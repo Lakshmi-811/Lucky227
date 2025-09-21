@@ -1,0 +1,29 @@
+package dsa;
+
+import java.util.Scanner;
+
+public class Str5 {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("enter string:");
+		String str = sc.nextLine();
+		System.out.println("input:"+str);
+		System.out.println("enter index:");
+		int index = sc.nextInt();
+		System.out.println("index:"+index);
+		System.out.println("enter character:");
+		String charac = sc.next();
+		System.out.println("character:"+charac);
+		String newString = new String();
+	    char[] ch = str.toCharArray();
+	    for(int i=0;i<str.length();i++) {
+	    	newString += str.charAt(i);
+	    	if(i == index) {
+	    		newString += charac;
+	    		
+	    	}
+	    }
+	   System.out.println("output:"+newString); 
+	}
+
+}
